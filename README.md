@@ -10,12 +10,12 @@ Get the newest setup file from the [Releases page](https://github.com/healingver
 
 | Version | File | Size |
 |---|---|---|
-| 1.1.2 | `AyatAlShifaStudio-Setup-1.1.2.exe` | 607 MB |
+| 1.1.3 | `AyatAlShifaStudio-Setup-1.1.3.exe` | 607 MB |
 
-SHA-256 of version 1.1.2:
+SHA-256 of version 1.1.3:
 
 ```
-7bc1c16cb34e05c06c1a53c19444f8df05c7fabdb1efcf88b8006ca9742c100a
+4c415ec76e8cc68f7b91bc9d413a98a973721cd15998191e522277005f0fcfb4
 ```
 
 ## Install
