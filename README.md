@@ -10,22 +10,24 @@ Get the newest setup file from the [Releases page](https://github.com/healingver
 
 | Version | File | Size |
 |---|---|---|
-| 1.0.0 | `AyatAlShifaStudio-Setup-1.0.0.exe` | 607 MB |
+| 1.1.1 | `AyatAlShifaStudio-Setup-1.1.1.exe` | 607 MB |
 
-SHA-256 of version 1.0.0:
+SHA-256 of version 1.1.1:
 
 ```
-d8bfc9f8b671d8bc544b63521a4c73c4df08b270daf4c841a272c9acbc92263b
+cbfb1388ff4c2f11c9b8cfb9a3e9ea247a7b3966e3f6405924d4ec08773c51d0
 ```
 
 ## Install
 
 1. Download the setup file and double-click it.
 2. Windows asks if the program may make changes: click **Yes**.
-3. On the last page, leave **Download the AI engine now** ticked. It is downloaded once: about 5 GB with an NVIDIA graphics card, about 2 GB without one.
+3. The setup downloads the AI engine by itself. It is downloaded once: about 5 GB with an NVIDIA graphics card, about 2 GB without one.
 4. Open Ayat Al-Shifa Studio from the desktop or the Start menu.
 
 If Windows shows a blue warning, click **More info**, then **Run anyway**. The warning appears because the program is new.
+
+You already have the program? Open it and click **Help**, then **Check for updates**.
 
 ## What your computer needs
 
