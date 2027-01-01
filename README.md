@@ -10,12 +10,12 @@ Get the newest setup file from the [Releases page](https://github.com/healingver
 
 | Version | File | Size |
 |---|---|---|
-| 1.1.6 | `AyatAlShifaStudio-Setup-1.1.6.exe` | 607 MB |
+| 1.1.7 | `AyatAlShifaStudio-Setup-1.1.7.exe` | 607 MB |
 
-SHA-256 of version 1.1.6:
+SHA-256 of version 1.1.7:
 
 ```
-63ea730895f07666b34223165d6d1099d424096dec28c8bbbf59b7aa52905540
+a31b8ecefad838871b635b491dffc01cd810f714ac35812f12fd43348530db8c
 ```
 
 ## Install
@@ -29,9 +29,13 @@ If Windows shows a blue warning, click **More info**, then **Run anyway**. The w
 
 You already have the program? Open it and click **Help**, then **Check for updates**.
 
+## Coming soon
+
+In shāʾ Allāh, Ayat Al-Shifa Studio is coming soon for **Android**, and as a **website** that works in the browser. Today it is a program for Windows.
+
 ## What your computer needs
 
-- Windows 11, 64-bit
+- Windows 10 or Windows 11, 64-bit
 - About 3 GB of free space for the program and up to 9 GB for the AI engine
 - An NVIDIA graphics card makes recognition and export faster. The program works without one too.
 - No account. After the AI engine is downloaded, the program works without the internet.
